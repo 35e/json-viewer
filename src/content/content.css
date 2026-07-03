@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg: var(--jv-bg);
+  --color-fg: var(--jv-fg);
+  --color-muted: var(--jv-muted);
+  --color-border: var(--jv-border);
+  --color-guide: var(--jv-guide);
+  --color-hover: var(--jv-hover);
+  --color-accent: var(--jv-accent);
+  --color-toolbar: var(--jv-toolbar);
+  --color-input: var(--jv-input);
+  --color-btn: var(--jv-btn);
+  --color-highlight: var(--jv-current);
+  --color-key: var(--jv-key);
+  --color-string: var(--jv-string);
+  --color-number: var(--jv-number);
+  --color-boolean: var(--jv-boolean);
+  --color-null: var(--jv-null);
+  --color-punct: var(--jv-punct);
+  --color-link: var(--jv-link);
+}
+
+.jv-root {
+  --jv-bg: #ffffff;
+  --jv-fg: #1f2328;
+  --jv-muted: #6e7781;
+  --jv-border: #d0d7de;
+  --jv-guide: #e6e9ee;
+  --jv-hover: #f0f3f6;
+  --jv-accent: #4f46e5;
+  --jv-toolbar: #f6f8fa;
+  --jv-input: #ffffff;
+  --jv-btn: #ffffff;
+  --jv-current: rgba(255, 212, 0, 0.35);
+  --jv-key: #0550ae;
+  --jv-string: #0a7b34;
+  --jv-number: #953800;
+  --jv-boolean: #8250df;
+  --jv-null: #6e7781;
+  --jv-punct: #57606a;
+  --jv-link: #0969da;
+}
+
+.jv-root[data-theme="dark"],
+.jv-root[data-theme="auto"] {
+  color-scheme: light dark;
+}
+.jv-root[data-theme="dark"] {
+  --jv-bg: #0d1117;
+  --jv-fg: #e6edf3;
+  --jv-muted: #8b949e;
+  --jv-border: #30363d;
+  --jv-guide: #21262d;
+  --jv-hover: #161b22;
+  --jv-accent: #a5b4fc;
+  --jv-toolbar: #161b22;
+  --jv-input: #0d1117;
+  --jv-btn: #21262d;
+  --jv-current: rgba(187, 128, 9, 0.45);
+  --jv-key: #79c0ff;
+  --jv-string: #7ee787;
+  --jv-number: #ffa657;
+  --jv-boolean: #d2a8ff;
+  --jv-null: #8b949e;
+  --jv-punct: #8b949e;
+  --jv-link: #58a6ff;
+}
+@media (prefers-color-scheme: dark) {
+  .jv-root[data-theme="auto"] {
+    --jv-bg: #0d1117;
+    --jv-fg: #e6edf3;
+    --jv-muted: #8b949e;
+    --jv-border: #30363d;
+    --jv-guide: #21262d;
+    --jv-hover: #161b22;
+    --jv-accent: #a5b4fc;
+    --jv-toolbar: #161b22;
+    --jv-input: #0d1117;
+    --jv-btn: #21262d;
+    --jv-current: rgba(187, 128, 9, 0.45);
+    --jv-key: #79c0ff;
+    --jv-string: #7ee787;
+    --jv-number: #ffa657;
+    --jv-boolean: #d2a8ff;
+    --jv-null: #8b949e;
+    --jv-punct: #8b949e;
+    --jv-link: #58a6ff;
+  }
+}
